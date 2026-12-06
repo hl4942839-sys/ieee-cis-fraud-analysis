@@ -1,0 +1,85 @@
+{
+  "zip_sha256": "4cc646da09d0a9b265983ffed775b1f9ee15af5266586df610e04d6adae0b829",
+  "zip_crc32": {
+    "sample_submission.csv": "12b7ef84",
+    "test_identity.csv": "6947a3cd",
+    "test_transaction.csv": "b17c258e",
+    "train_identity.csv": "1f1dd355",
+    "train_transaction.csv": "7336c867"
+  },
+  "time_bounds": [
+    0,
+    377945,
+    425188,
+    472432,
+    590540
+  ],
+  "official_test": {
+    "n": 506691,
+    "first": 18403224,
+    "last": 34214345,
+    "identity_n": 141907
+  },
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.0"
+  },
+  "seed": 20261205,
+  "decision_base": {
+    "case_value": 30.0,
+    "recovery_fraction": 0.3,
+    "review_cost": 2.0,
+    "friction": 5.0,
+    "review_share": 0.03
+  },
+  "winner": {
+    "model": "lgbm_full_127",
+    "rounds": 750,
+    "ap": 0.6772830585845698,
+    "roc_auc": 0.9233043753268501
+  },
+  "candidates": [
+    {
+      "model": "amount",
+      "rounds": null,
+      "ap": 0.05148115127247028,
+      "roc_auc": 0.49402773362807645
+    },
+    {
+      "model": "logistic",
+      "rounds": null,
+      "ap": 0.5175067412353835,
+      "roc_auc": 0.875449705409806
+    },
+    {
+      "model": "lgbm_core_63",
+      "rounds": 745,
+      "ap": 0.6535576405159167,
+      "roc_auc": 0.9214851587743191
+    },
+    {
+      "model": "lgbm_full_63",
+      "rounds": 538,
+      "ap": 0.663915861371614,
+      "roc_auc": 0.9224692254844129
+    },
+    {
+      "model": "lgbm_full_127",
+      "rounds": 750,
+      "ap": 0.6772830585845698,
+      "roc_auc": 0.9233043753268501
+    },
+    {
+      "model": "xgb_full",
+      "rounds": 550,
+      "ap": 0.6653694174348888,
+      "roc_auc": 0.9340138473851715
+    }
+  ],
+  "platt": {
+    "intercept": 0.6603999289448957,
+    "slope": 0.7691193697166996
+  }
+}

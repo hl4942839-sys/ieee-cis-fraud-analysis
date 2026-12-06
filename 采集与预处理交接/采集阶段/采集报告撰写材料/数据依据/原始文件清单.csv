@@ -1,0 +1,6 @@
+﻿file,rows,columns,bytes,crc32,unique_transaction_ids,duplicate_transaction_ids
+train_transaction.csv,590540,394,683351067,7336c867,590540,0
+train_identity.csv,144233,41,26529680,1f1dd355,144233,0
+test_transaction.csv,506691,393,613194934,b17c258e,506691,0
+test_identity.csv,141907,41,25797161,6947a3cd,141907,0
+sample_submission.csv,506691,2,6080314,12b7ef84,506691,0

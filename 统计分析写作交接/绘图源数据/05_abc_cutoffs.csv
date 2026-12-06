@@ -1,0 +1,4 @@
+﻿class,amount_lower_inclusive,amount_upper_exclusive,fit_target_cumulative_amount
+A,107.95,inf,0.8
+B,43.502,107.95,0.95
+C,0.0,43.502,1.0
